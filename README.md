@@ -14,7 +14,7 @@ A **console-based Employee Management System** built using **Java, JDBC, and MyS
 
 ---
 
-## 🛠️ Tech Stack
+##  Tech Stack
 
 * **Java (JDK 8+)**
 * **JDBC**
@@ -26,7 +26,6 @@ A **console-based Employee Management System** built using **Java, JDBC, and MyS
 
 ##  Project Structure
 
-```id="p3m7qd"
 src/main/java/com/emp
    ├── dao
    │     └── EmployeeDAO.java
@@ -36,13 +35,11 @@ src/main/java/com/emp
    │     └── EmployeePresentation.java
    └── util
          └── DBUtil.java
-```
 
 ---
 
 ##  Database Setup
 
-```sql id="k3n2sl"
 CREATE DATABASE employee_db;
 
 USE employee_db;
@@ -56,33 +53,26 @@ CREATE TABLE Employee (
     age INT,
     dateOfJoin DATE
 );
-```
 
 ---
 
 ##  How to Run
 
 1. Clone the repository
-
-```id="bfl9gl"
+2. 
 git clone https://github.com/onnur2711/java-jdbc-curd-application.git
-```
 
 2. Open the project in **Eclipse**
 
 3. Configure database credentials in `DBUtil.java`
 
-```java id="q9clok"
 String url = "jdbc:mysql://localhost:3306/employee_db";
 String username = "root";
 String password = "your_password";
-```
 
 4. Run:
 
-```id="d9r2uh"
 EmployeePresentation.java
-```
 
 ---
 
@@ -99,7 +89,6 @@ EmployeePresentation.java
 
 ##  Sample Output
 
-```id="n6lfu6"
 ===== Welcome to Employee Management =====
 
 1. Insert
@@ -112,17 +101,16 @@ Enter Name:
 Onnurbee Dudekula
 
 Employee record inserted successfully!
-```
 
 ---
 
-## 👨‍💻 Author
+##  Author
 
 **Onnurbee Dudekula**
-🔗 GitHub: https://github.com/onnur2711
+ GitHub: https://github.com/onnur2711
 
 ---
 
-## ⭐ Support
+##  Support
 
-If you like this project, give it a ⭐ on GitHub!
+If you like this project, give it a * on GitHub!
